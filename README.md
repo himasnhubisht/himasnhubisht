@@ -1,1 +1,1 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7571E&width=435&lines=AI+Engineer;Python+Developer;GenAI+Enthusiast;Building+LLM+Applications)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0D4CF7&width=435&lines=AI+Engineer;Python+Developer;GenAI+Enthusiast;Building+LLM+Applications)](https://git.io/typing-svg)
