@@ -1,35 +1,42 @@
 <h1 align="center">Hi 👋, I'm Himanshu Bisht</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=00F7FF&center=true&vCenter=true&random=false&width=700&lines=AI+Engineer;Python+Developer;FastAPI+Backend+Developer;Generative+AI+%7C+RAG+Enthusiast;Building+LLM+Powered+Applications" />
-</p>
+<h3 align="center">AI Engineer • Python Developer • FastAPI • GenAI • RAG</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/himanshu-bisht-4012b42b7/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:himanshubisht4189@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=00F7FF&center=true&vCenter=true&width=700&lines=AI+Engineer;Python+Developer;FastAPI+Developer;Generative+AI+Enthusiast;Building+LLM+Applications" />
 </p>
 
 ---
 
-# 💫 About Me
+## 👨‍💻 About Me
 
-🎓 Final Year Computer Science Student
+🎓 Final Year B.Tech CSE Student
 
 🤖 Passionate about Artificial Intelligence & Generative AI
 
-💻 Building AI applications using FastAPI, LangChain, Pinecone & FAISS
+🚀 Building AI-powered applications using FastAPI, LangChain, Pinecone & FAISS
 
-🚀 Interested in Backend Development & LLM Applications
-
-🌱 Currently learning **LangGraph, AI Agents & Docker**
+🌱 Currently learning AI Agents, LangGraph and Docker
 
 ---
 
-# 🚀 Tech Stack
+## 🌐 Connect With Me
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/himanshu-bisht-4012b42b7/">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
+</a>
+
+<a href="mailto:himanshubisht4189@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
+</a>
+
+</p>
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="center">
 
@@ -39,98 +46,63 @@
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Pinecone-0066FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FAISS-FF9900?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-00C853?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Generative_AI-FF4081?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangChain-black?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pinecone-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FAISS-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-green?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM-purple?style=for-the-badge"/>
 
 </p>
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-### 🌐 Website RAG Chatbot
+🌐 Website RAG Chatbot
 
-> AI-powered chatbot capable of answering questions from website content using LangChain + Pinecone.
+📄 PDF Chatbot
 
-### 📄 PDF Chatbot
-
-> Upload PDFs and chat with documents using FastAPI + RAG.
-
-### 🤟 Sign Language Detection
-
-> Deep Learning based sign language recognition system.
+🤟 Sign Language Detection
 
 ---
 
-# 📊 GitHub Analytics
+## 📊 GitHub Stats
 
-<p align="center">
+![](https://github-readme-stats.vercel.app/api?username=himashnubisht&show_icons=true&theme=tokyonight)
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+![](https://streak-stats.demolab.com?user=himashnubisht&theme=tokyonight)
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
-</p>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=himashnubisht&layout=compact&theme=tokyonight)
 
 ---
 
-# 🏆 GitHub Trophies
+## 🏆 GitHub Trophies
 
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</p>
+![](https://github-profile-trophy.vercel.app/?username=himashnubisht&theme=tokyonight&no-frame=true)
 
 ---
 
-# 📈 Contribution Graph
+## 📈 Contribution Graph
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
-
-</p>
+![](https://github-readme-activity-graph.vercel.app/graph?username=himashnubisht&theme=tokyo-night)
 
 ---
 
-# 🎯 Currently Working On
+## 🎯 Currently Learning
 
-✅ FastAPI APIs
-
-✅ LangChain Applications
-
-✅ Retrieval-Augmented Generation (RAG)
-
-✅ AI Agents
-
-✅ Backend Development
-
----
-
-# 📫 Contact
-
-📧 himanshubisht4189@gmail.com
-
-💼 LinkedIn
-
-https://www.linkedin.com/in/himanshu-bisht-4012b42b7/
+- FastAPI
+- LangChain
+- Pinecone
+- FAISS
+- RAG
+- AI Agents
+- Docker
 
 ---
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=himashnubisht&label=Profile%20Views&color=0e75b6&style=flat"/>
 
 </p>
 
